@@ -41,9 +41,9 @@ I'm a developer interested in most areas of computer science 🧑‍💻 — bui
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img alt="GitHub Stats" src="./assets/stats-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg" />
+    <img alt="GitHub Stats" src="./assets/overview-light.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg" />

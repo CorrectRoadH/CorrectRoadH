@@ -23,7 +23,7 @@ jobs:
         with:
           card: stats
           options: username=CorrectRoadH&show_icons=true&hide_border=true
-          path: assets/stats-light.svg
+          path: assets/overview-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
@@ -32,7 +32,7 @@ jobs:
         with:
           card: stats
           options: username=CorrectRoadH&show_icons=true&hide_border=true&theme=github_dark
-          path: assets/stats-dark.svg
+          path: assets/overview-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
